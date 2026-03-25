@@ -1,0 +1,24 @@
+{
+  "name": "azure-cdk",
+  "version": "0.0.0",
+  "description": "Deploy to Azure using CDK",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PatrikValkovic/azure-cdk.git"
+  },
+  "keywords": [
+    "azure",
+    "cdk",
+    "iac"
+  ],
+  "author": "Patrik Valkovič",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/PatrikValkovic/azure-cdk/issues"
+  },
+  "homepage": "https://github.com/PatrikValkovic/azure-cdk#readme"
+}
